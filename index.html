@@ -222,7 +222,7 @@
     .free-badge { background: rgba(104, 205, 151, .18); border: 1px solid rgba(119, 226, 168, .27); border-radius: 20px; color: #8be6b5; display: inline-block; font-size: 9px; margin-right: 8px; padding: 2px 8px; }
 
     /* Guarantees + close */
-    .guarantee-grid { display: grid; gap: 14px; grid-template-columns: repeat(2, 1fr); margin-top: 44px; }
+    .guarantee-grid { display: grid; gap: 14px; grid-template-columns: minmax(0, 620px); margin-top: 44px; }
     .guarantee { border: 1px solid var(--line); border-radius: 17px; padding: 22px 18px; }
     .guarantee-icon { align-items: center; background: var(--sky); border-radius: 10px; color: #197bd6; display: flex; height: 34px; justify-content: center; width: 34px; }
     .guarantee-icon svg { height: 18px; width: 18px; }
@@ -262,7 +262,7 @@
       .hero-grid { padding-top: 55px; }
       .dashboard-wrap { margin: 0 auto; max-width: 470px; width: calc(100% - 26px); }
       .feature-grid { grid-template-columns: repeat(2, 1fr); }
-      .guarantee-grid { grid-template-columns: repeat(2, 1fr); }
+      .guarantee-grid { grid-template-columns: 1fr; }
       .report-card { margin: 0 auto; max-width: 530px; }
       .journey-grid { gap: 35px; grid-template-columns: 1fr; }
       .journey-step, .journey-step + .journey-step { border-right: 0; padding-right: 25px; }
@@ -475,10 +475,6 @@
           <article class="guarantee">
             <span class="guarantee-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
             <h3>وصول للقراءة فقط</h3><p>اطلاع على التقارير عبر نظام أمازون المعتمد للشركاء، من غير إيميل أو باسورد، وتلغيه بضغطة في أي وقت.</p>
-          </article>
-          <article class="guarantee">
-            <span class="guarantee-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 13a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM5 21a7 7 0 0 1 14 0"/></svg></span>
-            <h3>سرية كاملة</h3><p>بياناتك التجارية سرية بعقد مكتوب، وفي بيئة معزولة تمامًا عن أي عميل آخر.</p>
           </article>
         </div>
       </div>
